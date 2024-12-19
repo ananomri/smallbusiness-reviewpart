@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete responsive flower website design tutorial</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+
+        <a href="#" class="logo">Clover of Memories🪶<span>.</span></a>
+        
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#products">products</a>
+            <a href="#review">review</a>
+            <a href="#contact">contact</a>
+        </nav>
+
+        <div class="icons">
+          <a href="#" class="fas fa-heart"></a>  
+          <a href="#" class="fas fa-shopping-cart"></a>  
+          <a href="#" class="fas fa-user"></a>  
+        </div>
+
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    
+    <section class="home" id="home">
+
+        <div class="content">
+            <h3>Handwritten Histories</h3>
+            <span>Personalized letters</span>
+            <p>
+                 Where the echoes of love and devotion intertwine. At برسيم الذكريات, we bring you vintage love letters that speak of timeless affection and jars filled with Quranic verses, duas, and the beautiful names of Allah, reminding us of the greatest love of all. Each piece is a handwritten journey of connection, faith, and cherished memories, crafted to inspire hearts and souls alike.</p>
+                            <a href="#" class="btn">shop now</a>
+        </div>
+    </section>
+
+
+
+
+
+
+<section class="about" id="about">
+
+    <h1 class="heading"><span>about</span> us</h1>
+
+    <div class="row">
+
+        <div class="video-contain">
+             <video src="./picrs/2a94ecac1bc186af16b6ad58d2c1799e.mp4" loop autoplay muted></video>
+             <h3>Best old love letters writters</h3>
+        </div>
+
+        <div class="content">
+            <h3>why choose us?</h3>
+            <p>
+                We bring the beauty of heartfelt expression to life, blending the nostalgia of handwritten love letters with the profound connection of faith. At برسيم الذكريات, we unearth whispered stories from times of yore, where ink-stained pages carried tales of love, hope, and devotion. Our vintage letters ignite imagination, while our Quran jars, dua jars, and collections of Allah’s beautiful names serve as timeless reminders of life’s greatest love. Each piece is a carefully crafted treasure, designed to leave a lasting imprint on your heart and soul.</p>
+                            <a href="#" class="btn">learn more</a>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="products" id="products">
+
+    <h1 class="heading">latest <span>products</span></h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <span class="discount">-10%</span>
+            <div class="image">
+                <img src="./picrs/picr1.jpeg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>flower pt</h3>
+                <div class="price">12 DTN <span>15 DTN</span></div>
+            </div>
+        </div>
+        
+
+        <div class="box">
+            <span class="discount">-15%</span>
+            <div class="image">
+                <img src="./picrs/picr2.jpeg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>flower pt</h3>
+                <div class="price">18 DTN <span>20 DTN</span></div>
+            </div>
+        </div>
+        
+
+        <div class="box">
+            <span class="discount">-5%</span>
+            <div class="image">
+                <img src="./picrs/pic3.jpeg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>flower pt</h3>
+                <div class="price">15 DTN <span>20 DTN</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <span class="discount">-20%</span>
+            <div class="image">
+                <img src="./picrs/picr4.jpeg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>flower pt</h3>
+                <div class="price">15 DTN <span>20 DTN</span></div>
+            </div>
+        </div>
+
+        
+        
+    </div>
+
+    
+</section>
+<section class="review">
+    <div class="heading">
+        <h1>Client <span>Reviews</span></h1>
+    </div>
+
+    <div class="box-container" id="reviews-container">
+    </div>
+
+    <div class="add-review">
+        <form id="review-form" onsubmit="addReview(event)">
+            <input type="text" id="name" placeholder="Votre nom..." required>
+            <select id="rating" required>
+                <option value="" disabled selected>Note</option>
+                <option value="1">1 - Mauvais</option>
+                <option value="2">2 - Passable</option>
+                <option value="3">3 - Moyen</option>
+                <option value="4">4 - Bon</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+            <textarea id="comment" placeholder="Écrivez votre avis..." required></textarea>
+            <button type="submit">Ajouter un avis</button>
+        </form>
+    </div>
+
+    <div class="clear-reviews">
+        <button onclick="clearReviews()">Supprimer tous les avis</button>
+    </div>
+</section>
+
+
+<script>
+    function addReview(event) {
+        event.preventDefault(); // Empêche le rechargement de la page
+        const name = document.getElementById('name').value;
+        const rating = document.getElementById('rating').value;
+        const comment = document.getElementById('comment').value;
+    
+        if (!name || !rating || !comment.trim()) {
+            alert("Veuillez remplir tous les champs.");
+            return;
+        }
+    
+        const reviews = JSON.parse(localStorage.getItem('reviews')) || [];
+        reviews.push({ name, rating, comment });
+    
+        localStorage.setItem('reviews', JSON.stringify(reviews));
+    
+        document.getElementById('review-form').reset(); // Réinitialise le formulaire
+        loadReviews();
+    }
+    
+    function loadReviews() {
+        const reviewsContainer = document.getElementById('reviews-container');
+        const reviews = JSON.parse(localStorage.getItem('reviews')) || [];
+    
+        reviewsContainer.innerHTML = '';
+        reviews.forEach(review => {
+            const box = document.createElement('div');
+            box.classList.add('box');
+            box.innerHTML = `
+                <p><strong>${review.name}</strong> - Note : ${review.rating}/5</p>
+                <p>${review.comment}</p>
+                <i class="fas fa-quote-right"></i>
+            `;
+            reviewsContainer.appendChild(box);
+        });
+    }
+    
+    function clearReviews() {
+        if (confirm("Êtes-vous sûr de vouloir supprimer tous les avis ?")) {
+            localStorage.removeItem('reviews'); // Supprime les avis du stockage local
+            const reviewsContainer = document.getElementById('reviews-container');
+            reviewsContainer.innerHTML = ''; // Vide le conteneur des avis sur la page
+            alert("Tous les avis ont été supprimés.");
+        }
+    }
+    
+    window.onload = loadReviews;
+    
+</script>
+
+
+<section class="contact">
+    <h1 class="heading"><span> contact </span> us </h1>
+    <div class="row">
+        <form action="">
+            <input type="text" placeholder="name" class="box">
+            <input type="email" placeholder="email" class="box">
+            <input type="number" placeholder="number" class="box">
+            <textarea name="" class="box" placeholder="message" id="" cols="30" rows="10"></textarea>
+            <input type="submit" value="send message" class="btn" >
+        </form>
+        <div class="image">
+           <img src="./picrs/télécharger.jpg" alt="">
+        </div>
+    </div>
+</section>
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#">home</a>
+            <a href="#">about</a>
+            <a href="#">products</a>
+            <a href="#">review</a>
+            <a href="#">contact</a>
+        </div>
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="#">my account</a>
+            <a href="#">my order</a>
+            <a href="#">my favorite</a>
+        </div>
+        <div class="box">
+            <h3>location</h3>
+            <a href="#">Monastir</a>
+            <a href="#">Gafsa</a>
+        </div>
+        <div class="box">
+            <h3>contact info</h3>
+            <a href="#">+216 93539132</a>
+            <a href="#">barssimaldhikrayat@gmail.com</a>
+            <a href="#">Monastir, Tunisia 5000</a>
+            <img src="" alt="Contact Image">
+        </div>
+    </div>
+    <div class="credit">
+        created by <span>Anan Omri</span> | all rights reserved
+    </div>
+</section>
+
+</body>
+</html>
